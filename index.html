@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CV Kawaii</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🌸 Generador de Currículum 🌸</h2>
+    <p class="dev">Desarrollador: Yaretzi Cabrera</p>
+    <button id="darkModeBtn">🌙 Modo oscuro</button>
+</header>
+
+<div class="container">
+
+    <!-- FORMULARIO -->
+    <div class="form-section">
+        <h3>Datos Personales</h3>
+
+        <input type="text" id="nameInput" placeholder="Nombre completo">
+        <input type="text" id="jobInput" placeholder="Profesión">
+        <input type="email" id="emailInput" placeholder="Correo">
+        <input type="text" id="phoneInput" placeholder="Teléfono">
+
+        <textarea id="aboutInput" placeholder="Perfil profesional"></textarea>
+
+        <h4>Color del CV 🎨</h4>
+        <input type="color" id="colorPicker" value="#ff9ecf">
+    </div>
+
+    <!-- CV -->
+    <div class="cv-section">
+        <div class="cv" id="cv">
+            <h1 id="displayName">Tu Nombre</h1>
+            <h2 id="displayJob">Tu Profesión</h2>
+            <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+            <p><strong>Teléfono:</strong> <span id="displayPhone"></span></p>
+
+            <h3>Perfil</h3>
+            <p id="displayAbout"></p>
+        </div>
+    </div>
+
+</div>
+
+<script src="function.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: #ffeef8;
+    transition: 0.3s;
+}
+
+header {
+    text-align: center;
+    padding: 15px;
+    background: #ff9ecf;
+    color: white;
+}
+
+.dev {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.container {
+    display: flex;
+    height: 90vh;
+}
+
+.form-section {
+    width: 40%;
+    padding: 20px;
+    background: #fff0f6;
+}
+
+.form-section input,
+.form-section textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffb6d9;
+}
+
+.cv-section {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cv {
+    width: 80%;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* 🌙 Modo oscuro */
+.dark {
+    background: #1e1e2f;
+    color: white;
+}
+
+.dark .form-section {
+    background: #2c2c3f;
+}
+
+.dark header {
+    background: #6a4c93;
+}
+
+.dark .cv {
+    background: #2c2c3f;
+    color: white;
+}
